@@ -1,0 +1,21 @@
+# ---------- Power BI ----------
+*.pbix.lock
+*.tmp
+
+# ---------- Data ----------
+data/raw/
+*.csv
+*.xlsx
+
+# ---------- Logs ----------
+*.log
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Python / Notebooks (if any) ----------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
